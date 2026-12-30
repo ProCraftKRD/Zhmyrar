@@ -14,25 +14,21 @@
 &nbsp;
 <a href="#core-capabilities"><img src="https://img.shields.io/badge/Languages-EN%20%7C%20CKB%20%7C%20AR-1A417A?style=for-the-badge" alt="EN | CKB | AR" /></a>
 &nbsp;
-<a href="#release-verification"><img src="https://img.shields.io/badge/Tests-25%2F25-15803D?style=for-the-badge" alt="Tests 25/25" /></a>
-&nbsp;
-<a href="#size--performance"><img src="https://img.shields.io/badge/Offline--First-Zero%20Ads-111827?style=for-the-badge" alt="Offline-First Zero Ads" /></a>
+<a href="#core-capabilities"><img src="https://img.shields.io/badge/Offline--First-Zero%20Ads-111827?style=for-the-badge" alt="Offline-First Zero Ads" /></a>
 
 <br />
 
 <a href="#core-capabilities">Capabilities</a> &nbsp;·&nbsp;
 <a href="#whats-new-in-v200">What's New</a> &nbsp;·&nbsp;
-<a href="#size--performance">Size &amp; R8</a> &nbsp;·&nbsp;
 <a href="#architecture">Architecture</a> &nbsp;·&nbsp;
-<a href="#getting-started">Build</a> &nbsp;·&nbsp;
-<a href="#release-verification">Verification</a>
+<a href="#getting-started">Build</a>
 
 </div>
 
 ---
 
 > [!NOTE]
-> **Zhmyrar (ژمێرەر · محاسب)** is a fast, offline-first native Android app for warehouse material weighing, pricing, and thermal receipt management—crafted by **Mohammed Sabir ([ProCraftKRD](https://github.com/ProCraftKRD))**. Version `2.0.0` completely replaces the legacy Capacitor/WebView stack with a **100% native Kotlin & Jetpack Compose** build using **MIUIX (HyperOS-style UI)**, **10 adaptive accent palettes**, **full trilingual RTL/LTR support**, **smart Bluetooth printer filtering**, and **predictive back navigation**.
+> **Zhmyrar (ژمێرەر · محاسب)** is a fast, offline-first native Android app for warehouse material weighing, pricing, and thermal receipt management—crafted by **Mohammed Sabir ([ProCraftKRD](https://github.com/ProCraftKRD))**. Built with **100% native Kotlin & Jetpack Compose** using **MIUIX (HyperOS-style UI)**, **10 adaptive accent palettes**, **full trilingual RTL/LTR support**, **smart Bluetooth printer filtering**, and **predictive back navigation** — packed into a tiny **1.62 MB** APK.
 
 ---
 
@@ -56,27 +52,13 @@
 
 See [`CHANGELOG.md`](CHANGELOG.md) and [`docs/releases/v2.0.0.md`](docs/releases/v2.0.0.md) for the complete release notes.
 
-- **100% Native Kotlin Rewrite:** Abandoned Capacitor/WebView completely; reduced release APK size from **`15.42 MB` → `1.62 MB` (`89.5%` smaller)**.
+- **R8-Shrunk Native Build:** Built with 100% native Kotlin & Jetpack Compose, optimized with R8 full mode and resource shrinking into a **`1.62 MB`** release APK.
 - **MIUIX (HyperOS) Redesign & Dynamic Themed Logo:** Pure neutral light/OLED dark surfaces, collapsing headers, inset hairline dividers, 10 palettes, consistent tonal Edit/Delete buttons, and a dynamic theme-matching logo + HyperOS Blue launcher icon.
 - **Full Trilingual & Launcher Name Update:** `Zhmyrar` (EN), `ژمێرەر` (CKB), and `محاسب` (AR) across both in-app copy and Android launcher resources.
 - **Predictive Back & Tab Motion Polish:** Screen-behind tab reveal, zero-flash handoff, gradual 1:1 nav bar glow interpolation with no double animation, directional tab transitions, and straight-downward dialog dismiss.
 - **Bluetooth Printer Filtering & On/Off Switch:** Hides non-printer Bluetooth devices and adds a persistent **Enable printing system** toggle that switches receipt actions cleanly to **Save**.
 - **Catalog, Dialog & Price Sync Fixes:** Replaced glitchy unmounted `SuperDialog` wrappers with `HyperOsDialog`, added theme-matched inline category dropdown + **Add category**, fixed smooth jitter-free drag reordering, stabilized category ordering, added automatic cart price/name/unit sync, and removed all library/framework mentions from in-app copy.
 - **Package Rename & Developer Footer:** Renamed package `com.procraft.zhmyrar` → `com.procraftkrd.zhmyrar` across all 53 files and updated the Settings footer to match EPU Bologna's `DeveloperCreditCard` + GitHub/Telegram links.
-
----
-
-## Size & Performance
-
-| Build | Stack | Shrinking | APK Size |
-| :--- | :--- | :---: | :---: |
-| **`v1.3.3` (Legacy)** | Capacitor + WebView + Tailwind | Off | `15.42 MB` |
-| **`v2.0.0` (Current)** | Native Kotlin + Compose + MIUIX | R8 Full Mode + Resource Shrinking | **`1.62 MB` (`89.5%` smaller)** |
-
-Optimizations in `v2.0.0`:
-- `android.enableR8.fullMode=true`, `isMinifyEnabled = true`, `isShrinkResources = true`, `proguard-android-optimize.txt`
-- Tightened Room-only ProGuard rules and stripped debug logs & Kotlin `Intrinsics` strings
-- Removed unused third-party locale bundles via `resourceConfigurations` (`en`, `ckb`, `ar`)
 
 ---
 
@@ -118,32 +100,6 @@ cd Zhmyrar
 # Build R8-shrunk release APK
 ./gradlew assembleRelease
 ```
-
-### Signed Release Setup
-
-Create a local `keystore.properties` file in the project root (ignored by `.gitignore` — **never commit keystores or passwords**):
-
-```properties
-storeFile=path/to/your-release-keystore
-storePassword=YOUR_STORE_PASSWORD
-keyAlias=YOUR_KEY_ALIAS
-keyPassword=YOUR_KEY_PASSWORD
-```
-
----
-
-## Release Verification
-
-| Item | Value |
-| :--- | :--- |
-| **Application ID** | `com.zhmyrar.procraftkrd` |
-| **Source Package** | `com.procraftkrd.zhmyrar` |
-| **Version** | `2.0.0` (`versionCode 9`) |
-| **Min / Target SDK** | Android 8.0 (`API 26`) / Android 15 (`API 35`) |
-| **Unit Tests** | **`25 / 25` passed across `7` suites** |
-| **Release APK Size (R8)** | **`1.62 MB`** (`1,700,904` bytes — `89.5%` smaller than `v1.3.3`) |
-| **APK SHA-256 (current build)** | `B37DE6F79CC3312EDBC660F2164895BA078985DCCA76A75AE625641B35A72DC4` |
-| **Signing Note** | Current local APK is debug-signed until `keystore.properties` is provided for final release signing |
 
 ---
 

@@ -14,14 +14,14 @@
 &nbsp;
 <a href="#المزايا-الرئيسية"><img src="https://img.shields.io/badge/Languages-EN%20%7C%20CKB%20%7C%20AR-1A417A?style=for-the-badge" alt="EN | CKB | AR" /></a>
 &nbsp;
-<a href="#التحقق-من-الإصدار"><img src="https://img.shields.io/badge/Tests-25%2F25-15803D?style=for-the-badge" alt="Tests 25/25" /></a>
+<a href="#المزايا-الرئيسية"><img src="https://img.shields.io/badge/Offline--First-Zero%20Ads-111827?style=for-the-badge" alt="Offline-First Zero Ads" /></a>
 
 </div>
 
 ---
 
 > [!NOTE]
-> **محاسب (Zhmyrar · ژمێرەر)** تطبيق أندرويد أصلي سريع يعمل بدون إنترنت لحساب أوزان وأسعار المواد وإدارة إيصالات المستودعات، من تطوير **محمد صابر ([ProCraftKRD](https://github.com/ProCraftKRD))**. تم التخلي بالكامل عن **Capacitor/WebView** في الإصدار `2.0.0` وإعادة بناء التطبيق بـ **Kotlin و Jetpack Compose** وتصميم **MIUIX (HyperOS)**.
+> **محاسب (Zhmyrar · ژمێرەر)** تطبيق أندرويد أصلي سريع يعمل بدون إنترنت لحساب أوزان وأسعار المواد وإدارة إيصالات المستودعات، من تطوير **محمد صابر ([ProCraftKRD](https://github.com/ProCraftKRD))**. مبني بـ **Kotlin و Jetpack Compose** وتصميم **MIUIX (HyperOS)** بحجم **`1.62 MB`** فقط.
 
 ---
 
@@ -36,27 +36,6 @@
 - **طباعة حرارية ذكية (58mm / 80mm):** تصفية أجهزة البلوتوث لإظهار الطابعات الحرارية فقط (وإخفاء السماعات والسيارات والهواتف والساعات)، مع مفتاح **تفعيل/إيقاف نظام الطباعة**.
 - **مصمم إيصالات مباشر وتكامل تيليجرام:** معاينة فورية للإيصال، إرسال تلقائي أو يدوي لتيليجرام، وأرشيف محلي قابل للبحث.
 - **إدارة الفئات وإعادة الترتيب السلس:** قائمة فئات متوافقة مع الثيم مع خيار **إضافة تصنيف جديد**، وسحب وإفلات سلس داخل كل فئة مع ترتيب ثابت للفئات.
-
----
-
-## الحجم والأداء
-
-| الإصدار | البنية | تقليص الحجم | حجم APK |
-| :--- | :--- | :---: | :---: |
-| **`v1.3.3` (سابقاً)** | Capacitor + WebView | معطّل | `15.42 MB` |
-| **`v2.0.0` (الحالي)** | Kotlin + Compose + MIUIX | R8 Full Mode + Resource Shrinking | **`1.62 MB` (`89.5%` أصغر)** |
-
----
-
-## التحقق من الإصدار
-
-| البند | القيمة |
-| :--- | :--- |
-| **Package / Application ID** | `com.procraftkrd.zhmyrar` / `com.zhmyrar.procraftkrd` |
-| **الإصدار** | `2.0.0` (`versionCode 9`) |
-| **الاختبارات (Unit Tests)** | **`25 / 25`** ضمن 7 مجموعات |
-| **حجم Release APK** | **`1.62 MB`** (`1,700,904` بايت) |
-| **SHA-256** | `B37DE6F79CC3312EDBC660F2164895BA078985DCCA76A75AE625641B35A72DC4` |
 
 ---
 
