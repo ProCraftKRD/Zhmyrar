@@ -17,7 +17,7 @@ val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "zh
 class PreferencesManager(private val context: Context) {
 
     companion object {
-        val COLOR_PALETTE = stringPreferencesKey("color_palette") // DYNAMIC, INDIGO, NAVY, AMOLED, YIN_YANG, EMERALD, AMETHYST, SUNSET
+        val COLOR_PALETTE = stringPreferencesKey("color_palette") // DYNAMIC, INDIGO, NAVY, AMOLED, YIN_YANG, EMERALD, TEAL, AMETHYST, ROSE, SUNSET
         val THEME_MODE = stringPreferencesKey("theme_mode") // "system", "light", or "dark"
         val APP_LANGUAGE = stringPreferencesKey("app_language") // "ckb", "ar", or "en"
         val DISPLAY_SCALE = stringPreferencesKey("display_scale") // COMPACT, NORMAL, LARGE, EXTRA_LARGE
