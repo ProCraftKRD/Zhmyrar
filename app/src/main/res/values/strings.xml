@@ -1,0 +1,132 @@
+<resources>
+    <string name="app_name">Zhmyrar</string>
+    <string name="app_subtitle">کێشان، نرخ و پسوولە</string>
+    <string name="calculator_tab">ژمێرەر</string>
+    <string name="materials_tab">کەرەستەکان</string>
+    <string name="history_tab">مێژوو</string>
+    <string name="settings_tab">ڕێکخستن</string>
+    <string name="grand_total">کۆی گشتی</string>
+    <string name="dinar">دینار</string>
+    <string name="kg">کگم</string>
+    <string name="piece">دانە</string>
+    <string name="unit_kg">کیلۆگرام (kg)</string>
+    <string name="unit_piece">دانە (بڕ)</string>
+    <string name="add_other_material">کەرەستەی تر</string>
+    <string name="cart_title">لیستی وەرگیراوەکان</string>
+    <string name="empty_cart_title">هیچ کەرەستەیەک نییە</string>
+    <string name="empty_cart_desc">یەکێک لە کەرەستەکانی سەرەوە هەڵبژێرە بۆ زیادکردن</string>
+    <string name="add_material_title">زیادکردنی کەرەستە</string>
+    <string name="material_name_label">ناوی کەرەستە</string>
+    <string name="material_name_required">تکایە ناوی کەرەستە بنووسە</string>
+    <string name="category_label">جۆر / پۆل</string>
+    <string name="category_custom_hint">پۆلێکی نوێ بنووسە...</string>
+    <string name="unit_label">یەکەی پێوانە</string>
+    <string name="base_price_label">نرخی بنەڕەتی (دینار)</string>
+    <string name="save">پاشەکەوتکردن</string>
+    <string name="save_changes">هەڵگرتنی گۆڕانکاری</string>
+    <string name="cancel">پاشگەزبوونەوە</string>
+    <string name="edit_title">دەسکاریکردنی کەرەستە</string>
+    <string name="search_placeholder">گەڕان بۆ ناوی کەرەستە...</string>
+    <string name="search_empty_title">هیچ ئەنجامێک نەدۆزرایەوە</string>
+    <string name="search_empty_desc">ناوێکی تر تاقی بکەرەوە</string>
+    <string name="font_size_title">قەبارەی فۆنت</string>
+    <string name="font_preview_sample">نموونەی دەقی کوردی بۆ قەبارە</string>
+    <string name="theme_mode_title">شێوازی ڕووکار</string>
+    <string name="theme_system">سیستەم</string>
+    <string name="theme_light">ڕووناک</string>
+    <string name="theme_dark">تاریک</string>
+    <string name="dynamic_color_title">ڕەنگی داینامیکی (Material You)</string>
+    <string name="dynamic_color_desc">وەرگرتنی ڕەنگەکان لە پاشبنەمای ئامێرەکەت</string>
+    <string name="dynamic_color_active_note">کاتێک Material You چالاکە، ڕەنگەکان لە پاشبنەمای سیستەم وەردەگیرێن.</string>
+    <string name="primary_color_title">ڕەنگی سەرەکی</string>
+    <string name="appearance_section_title">ڕووکار و ڕەنگەکان</string>
+    <string name="about_app_title">دەربارەی ئەپ</string>
+    <string name="about_device_label">ئامێر</string>
+    <string name="about_version_label">وەشان</string>
+    <string name="about_app_desc">ژمێرەری خێرا و پارێزراوی کەرەستەکان بۆ کۆگا بە ڕووکاری Material You. هەموو زانیارییەکان لە ناو ئامێرەکەت بە پارێزراوی دەمێننەوە و بێ ئینتەرنێت کار دەکات، بەبێ ڕیکلام و شوێنپێهەڵگرتن.</string>
+    <string name="exit_app">دەرچوون لە بەرنامە</string>
+    <string name="made_with_pride">گەشەپێدراوە لەلایەن</string>
+    <string name="developer_name">ProCraftKRD</string>
+    <string name="confirm_title">دڵنیایت؟</string>
+    <string name="no">نەخێر</string>
+    <string name="yes">بەڵێ</string>
+    <string name="clear_cart_title">بەتاڵکردنی ژمێرەر</string>
+    <string name="confirm_clear_calculator">دەتەوێت ئەم کڕینانە لە مێژوو پاشەکەوت بکەیت یان تەنها بیانسڕیتەوە؟</string>
+    <string name="save_and_clear_action">پاشەکەوت و بەتاڵکردن</string>
+    <string name="discard_cart_action">سڕینەوە بێ پاشەکەوت</string>
+    <string name="confirm_remove_cart_item">دڵنیایت لە سڕینەوەی ئەم بڕگەیە لە لیستی وەرگیراوەکان؟</string>
+    <string name="confirm_remove_material">دڵنیایت لە سڕینەوەی ئەم کەرەستەیە بە تەواوی؟</string>
+    <string name="confirm_delete_receipt">دڵنیایت لە سڕینەوەی ئەم پسوولەیە لە مێژوودا؟</string>
+    <string name="confirm_clear_history">دڵنیایت لە سڕینەوەی هەموو پسوولەکانی مێژوو بە یەکجاری؟</string>
+    <string name="no_price">بێ نرخ</string>
+    <string name="custom_material">کەرەستەی تایبەت</string>
+    <string name="custom_name_prompt">ناوی کەرەستە بنووسە:</string>
+    <string name="custom_name_placeholder">نموونە: پلاستیک، سپلیت ...</string>
+    <string name="weight_or_qty">کێش / بڕ</string>
+    <string name="unit_price">نرخی یەکە</string>
+    <string name="item_subtotal">کۆی ئەم بڕگەیە</string>
+    <string name="view_receipt">پسوولە</string>
+
+    <!-- Seller Name (person selling materials to the warehouse) -->
+    <string name="seller_name_label">ناوی فرۆشیار</string>
+    <string name="seller_name_placeholder">ناوی فرۆشیار لێرە بنووسە...</string>
+
+    <!-- Warehouse Name -->
+    <string name="warehouse_name_label">ناوی کۆگا</string>
+    <string name="warehouse_name_placeholder">ناوی کۆگا لێرە بنووسە...</string>
+
+    <!-- Receipt Details & Bottom Sheet -->
+    <string name="receipt_title">پسوولەی وەرگرتن</string>
+    <string name="receipt_breakdown">وردەکاری پسوولەی وەرگرتن</string>
+    <string name="receipt_number">ژمارەی پسوولە</string>
+    <string name="warehouse_label">کۆگا</string>
+    <string name="seller_label">فرۆشیار</string>
+    <string name="date_time_label">بەروار و کات</string>
+    <string name="total_weight">کۆی کێش</string>
+    <string name="total_pieces">کۆی دانە</string>
+    <string name="copy_receipt">کۆپیکردن</string>
+    <string name="receipt_copied">پسوولەکە بە سەرکەوتوویی کۆپی کرا</string>
+    <string name="send_telegram">تێلیگرام</string>
+    <string name="print_receipt">چاپکردن</string>
+    <string name="print_and_save">چاپ و پاشەکەوتکردن</string>
+    <string name="save_only">پاشەکەوت</string>
+    <string name="save_receipt_done">پسوولەکە پاشەکەوت کرا</string>
+    <string name="receipt_saved_no_printer">پسوولە پاشەکەوت کرا (هیچ چاپکەرێک دیاری نەکراوە)</string>
+    <string name="sent_to_telegram_badge">نێردراو</string>
+    <string name="close">داخستن</string>
+
+    <!-- History Tab -->
+    <string name="history_title">مێژووی پسوولەکان</string>
+    <string name="history_search_placeholder">گەڕان بەپێی فرۆشیار یان ژمارە...</string>
+    <string name="empty_history_title">هیچ پسوولەیەک نییە</string>
+    <string name="empty_history_desc">هەموو پسوولە پاشەکەوتکراوەکان لێرە دەردەکەون</string>
+    <string name="history_total_receipts">کۆی پسوولەکان</string>
+    <string name="history_total_value">کۆی گشتی بەها</string>
+    <string name="receipt_details">وردەکاری پسوولە</string>
+    <string name="delete_all_history">سڕینەوەی هەموو مێژوو</string>
+
+    <!-- Telegram Settings -->
+    <string name="telegram_section_title">بۆتی تێلیگرام</string>
+    <string name="telegram_bot_token">تۆکنی بۆت</string>
+    <string name="telegram_bot_token_placeholder">123456:ABC-DEF...</string>
+    <string name="telegram_chat_id">ئایدی کەناڵ یان چات</string>
+    <string name="telegram_chat_id_placeholder">-1001234567890 یان @mychannel</string>
+    <string name="telegram_auto_send">ناردنی خۆکار کاتی پاشەکەوتکردن</string>
+    <string name="telegram_test_btn">تاقیکردنەوەی پەیوەندی</string>
+    <string name="telegram_test_success">پەیامی تاقیکردنەوە بە سەرکەوتوویی نێردرا</string>
+    <string name="telegram_test_failed">هەڵە لە ناردنی پەیام بۆ تێلیگرام. تۆکن و ئایدی بپشکنە.</string>
+    <string name="telegram_missing_creds">تکایە سەرەتا تۆکن و ئایدی کەناڵ پڕبکەرەوە لە ڕێکخستن.</string>
+
+    <!-- Bluetooth & USB Printer Settings -->
+    <string name="printer_section_title">چاپکەری پسوولە</string>
+    <string name="select_printer">هەڵبژاردنی چاپکەر</string>
+    <string name="no_printer_selected">هیچ چاپکەرێک دیاری نەکراوە</string>
+    <string name="scan_paired_printers">نوێکردنەوەی لیست</string>
+    <string name="test_print_btn">چاپی تاقیکردنەوە</string>
+    <string name="test_print_success">چاپی تاقیکردنەوە بە سەرکەوتوویی نێردرا</string>
+    <string name="test_print_failed">هەڵە لە پەیوەستبوون بە چاپکەر. دڵنیابە داگیرساوە و پەیوەستە.</string>
+    <string name="printer_missing">تکایە سەرەتا چاپکەرێک لە ڕێکخستن هەڵبژێرە.</string>
+    <string name="bluetooth_permission_needed">مۆڵەتی بلووتووس پێویستە بۆ دۆزینەوەی چاپکەر.</string>
+    <string name="receipt_design_title">دیزاینی چاپی پسوولە</string>
+    <string name="feed_lines_label">ژمارەی هێڵی بۆشایی دوای چاپ</string>
+</resources>

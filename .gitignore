@@ -1,0 +1,28 @@
+# Gradle & Android build artifacts
+.gradle/
+**/build/
+local.properties
+captures/
+.cxx/
+*.apk
+*.aab
+*.dm
+*.ap_
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Signing keys & credentials (NEVER commit these!)
+key
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+keystore/
+keystore.properties
+release-artifacts/

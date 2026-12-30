@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Zhmyrar logo">
+  <defs>
+    <linearGradient id="zhmyrar-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3482FF" />
+      <stop offset="100%" stop-color="#1F68E5" />
+    </linearGradient>
+    <linearGradient id="zhmyrar-sheet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#EAF2FF" />
+    </linearGradient>
+  </defs>
+
+  <!-- HyperOS squircle container -->
+  <rect x="24" y="24" width="464" height="464" rx="112" ry="112" fill="url(#zhmyrar-bg)" />
+
+  <!-- Subtle inner depth ring -->
+  <rect x="34" y="34" width="444" height="444" rx="102" ry="102" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="4" />
+
+  <!-- Receipt / Ledger Card with sawtooth bottom edge -->
+  <path
+    d="M146 146
+       C146 124 164 106 186 106
+       L326 106
+       C348 106 366 124 366 146
+       L366 392
+       L344 374
+       L322 392
+       L300 374
+       L278 392
+       L256 374
+       L234 392
+       L212 374
+       L190 392
+       L168 374
+       L146 392 Z"
+    fill="url(#zhmyrar-sheet)" />
+
+  <!-- Balance scale crossbar motif -->
+  <rect x="190" y="152" width="132" height="24" rx="12" fill="#3482FF" />
+  <circle cx="256" cy="164" r="22" fill="#3482FF" />
+  <circle cx="256" cy="164" r="9" fill="#FFFFFF" />
+
+  <!-- Dual balance bars -->
+  <rect x="190" y="212" width="58" height="20" rx="10" fill="#3482FF" fill-opacity="0.88" />
+  <rect x="268" y="212" width="54" height="20" rx="10" fill="#3482FF" fill-opacity="0.72" />
+
+  <!-- Ledger item rows -->
+  <rect x="190" y="258" width="132" height="18" rx="9" fill="#3482FF" fill-opacity="0.28" />
+  <rect x="190" y="298" width="84" height="18" rx="9" fill="#3482FF" fill-opacity="0.28" />
+
+  <!-- Accent total pill -->
+  <rect x="286" y="294" width="36" height="26" rx="13" fill="#3482FF" />
+</svg>
