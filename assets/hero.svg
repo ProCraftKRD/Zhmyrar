@@ -56,7 +56,7 @@
     <text x="84" y="154" fill="#FFFFFF" font-size="68" font-weight="800" letter-spacing="-1.5">Zhmyrar</text>
     <text x="394" y="150" fill="#60A5FA" font-size="24" font-weight="700">v2.0.0</text>
     <text x="84" y="206" fill="#E5EFFF" font-size="25" font-weight="600">Weighing, Pricing &amp; Thermal Receipt App</text>
-    <text x="84" y="244" fill="#94A3B8" font-size="18" font-weight="400">ژمێرەر  ·  محاسب  ·  100% Native Android  ·  Offline-First</text>
+    <text x="84" y="244" fill="#94A3B8" font-size="18" font-weight="400">100% Native Android  ·  Offline-First  ·  <tspan direction="rtl" unicode-bidi="isolate">ژمێرەر</tspan>  ·  <tspan direction="rtl" unicode-bidi="isolate">محاسب</tspan></text>
 
     <!-- Feature pills -->
     <g transform="translate(84, 288)">
@@ -67,7 +67,7 @@
       <text x="287" y="26" fill="#E5EFFF" font-size="14" font-weight="600" text-anchor="middle">58mm / 80mm ESC/POS</text>
 
       <rect x="394" y="0" width="150" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.16" />
-      <text x="469" y="26" fill="#E5EFFF" font-size="14" font-weight="600" text-anchor="middle">1.62 MB (R8)</text>
+      <text x="469" y="26" fill="#E5EFFF" font-size="14" font-weight="600" text-anchor="middle">1.64 MB (R8)</text>
 
       <rect x="558" y="0" width="156" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.16" />
       <text x="636" y="26" fill="#60A5FA" font-size="14" font-weight="600" text-anchor="middle">Telegram Bot</text>

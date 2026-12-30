@@ -4,11 +4,11 @@
 
 <br />
 
-<img src="assets/hero.svg" alt="ژمێرەر v2.0.0 — ئەپی ڕەسەنی ئەندرۆید بۆ کێشان، نرخاندن و پسوولە" width="100%" />
+<img src="assets/hero.png" alt="ژمێرەر v2.0.0 — ئەپی ڕەسەنی ئەندرۆید بۆ کێشان، نرخاندن و پسوولە" width="100%" />
 
 <br /><br />
 
-<a href="https://github.com/ProCraftKRD/Zhmyrar/releases/latest"><img src="https://img.shields.io/badge/Download-v2.0.0-3482FF?style=for-the-badge" alt="Download v2.0.0" /></a>
+<a href="https://github.com/ProCraftKRD/Zhmyrar/releases/latest"><img src="https://img.shields.io/github/v/release/ProCraftKRD/Zhmyrar?label=Download%20v2.0.0&style=for-the-badge&color=3482FF" alt="Download v2.0.0" /></a>
 &nbsp;
 <a href="#دەستپێکردن-و-بیڵدکردن"><img src="https://img.shields.io/badge/Android-8.0%2B-0F766E?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" /></a>
 &nbsp;
@@ -21,7 +21,7 @@
 ---
 
 > [!NOTE]
-> **ژمێرەر (Zhmyrar · محاسب)** ئەپێکی خێرا و بێ ئینتەرنێتی ئەندرۆیدە بۆ کێشان، نرخاندن و بەڕێوەبردنی پسوولەی کەرەستەکانی کۆگا، گەشەپێدراوە لەلایەن **محەمەد سابیر ([ProCraftKRD](https://github.com/ProCraftKRD))**. بە **١٠٠٪ Kotlin و Jetpack Compose** لەگەڵ ڕووکاری **MIUIX (HyperOS)** دروستکراوە و قەبارەکەی تەنیا **`1.62 MB`** ـە.
+> **ژمێرەر (Zhmyrar · محاسب)** ئەپێکی خێرا و بێ ئینتەرنێتی ئەندرۆیدە بۆ کێشان، نرخاندن و بەڕێوەبردنی پسوولەی کەرەستەکانی کۆگا، گەشەپێدراوە لەلایەن **محەمەد سابیر ([ProCraftKRD](https://github.com/ProCraftKRD))**. بە **١٠٠٪ Kotlin و Jetpack Compose** لەگەڵ ڕووکاری **MIUIX (HyperOS)** دروستکراوە و قەبارەکەی تەنیا **`1.64 MB`** ـە.
 
 ---
 

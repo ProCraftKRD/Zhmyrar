@@ -4,11 +4,11 @@
 
 <br />
 
-<img src="assets/hero.svg" alt="Zhmyrar v2.0.0 — Native Android Warehouse Weighing, Pricing & Thermal Receipt App" width="100%" />
+<img src="assets/hero.png" alt="Zhmyrar v2.0.0 — Native Android Warehouse Weighing, Pricing & Thermal Receipt App" width="100%" />
 
 <br /><br />
 
-<a href="https://github.com/ProCraftKRD/Zhmyrar/releases/latest"><img src="https://img.shields.io/badge/Download-v2.0.0-3482FF?style=for-the-badge" alt="Download v2.0.0" /></a>
+<a href="https://github.com/ProCraftKRD/Zhmyrar/releases/latest"><img src="https://img.shields.io/github/v/release/ProCraftKRD/Zhmyrar?label=Download%20v2.0.0&style=for-the-badge&color=3482FF" alt="Download v2.0.0" /></a>
 &nbsp;
 <a href="#getting-started"><img src="https://img.shields.io/badge/Android-8.0%2B-0F766E?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" /></a>
 &nbsp;
@@ -28,7 +28,7 @@
 ---
 
 > [!NOTE]
-> **Zhmyrar (ژمێرەر · محاسب)** is a fast, offline-first native Android app for warehouse material weighing, pricing, and thermal receipt management—crafted by **Mohammed Sabir ([ProCraftKRD](https://github.com/ProCraftKRD))**. Built with **100% native Kotlin & Jetpack Compose** using **MIUIX (HyperOS-style UI)**, **10 adaptive accent palettes**, **full trilingual RTL/LTR support**, **smart Bluetooth printer filtering**, and **predictive back navigation** — packed into a tiny **1.62 MB** APK.
+> **Zhmyrar (ژمێرەر · محاسب)** is a fast, offline-first native Android app for warehouse material weighing, pricing, and thermal receipt management—crafted by **Mohammed Sabir ([ProCraftKRD](https://github.com/ProCraftKRD))**. Built with **100% native Kotlin & Jetpack Compose** using **MIUIX (HyperOS-style UI)**, **10 adaptive accent palettes**, **full trilingual RTL/LTR support**, **smart Bluetooth printer filtering**, and **predictive back navigation** — packed into a tiny **1.64 MB** APK.
 
 ---
 
@@ -52,7 +52,7 @@
 
 See [`CHANGELOG.md`](CHANGELOG.md) and [`docs/releases/v2.0.0.md`](docs/releases/v2.0.0.md) for the complete release notes.
 
-- **R8-Shrunk Native Build:** Built with 100% native Kotlin & Jetpack Compose, optimized with R8 full mode and resource shrinking into a **`1.62 MB`** release APK.
+- **R8-Shrunk Native Build:** Built with 100% native Kotlin & Jetpack Compose, optimized with R8 full mode and resource shrinking into a **`1.64 MB`** signed release APK.
 - **MIUIX (HyperOS) Redesign & Dynamic Themed Logo:** Pure neutral light/OLED dark surfaces, collapsing headers, inset hairline dividers, 10 palettes, consistent tonal Edit/Delete buttons, and a dynamic theme-matching logo + HyperOS Blue launcher icon.
 - **Full Trilingual & Launcher Name Update:** `Zhmyrar` (EN), `ژمێرەر` (CKB), and `محاسب` (AR) across both in-app copy and Android launcher resources.
 - **Predictive Back & Tab Motion Polish:** Screen-behind tab reveal, zero-flash handoff, gradual 1:1 nav bar glow interpolation with no double animation, directional tab transitions, and straight-downward dialog dismiss.
